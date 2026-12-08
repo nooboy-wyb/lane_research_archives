@@ -1,0 +1,34 @@
+[
+  {
+    "variant": "strength_0",
+    "n": 3,
+    "clip_rain": 0.24605735143025717,
+    "clip_wet_only": 0.25390224655469257,
+    "clip_delta_rain": 0.0,
+    "dino_roundtrip_generated_mse": 0.0
+  },
+  {
+    "variant": "strength_0p35",
+    "n": 3,
+    "clip_rain": 0.27484503388404846,
+    "clip_wet_only": 0.2833968997001648,
+    "clip_delta_rain": 0.0287876824537913,
+    "dino_roundtrip_generated_mse": 0.03904856493075689
+  },
+  {
+    "variant": "strength_0p65",
+    "n": 3,
+    "clip_rain": 0.2770906190077464,
+    "clip_wet_only": 0.2759566108385722,
+    "clip_delta_rain": 0.031033267577489216,
+    "dino_roundtrip_generated_mse": 0.05106219028433164
+  },
+  {
+    "variant": "strength_1",
+    "n": 3,
+    "clip_rain": 0.2904580533504486,
+    "clip_wet_only": 0.2755783498287201,
+    "clip_delta_rain": 0.044400701920191445,
+    "dino_roundtrip_generated_mse": 0.08214974651734035
+  }
+]

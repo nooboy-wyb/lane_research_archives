@@ -1,0 +1,9 @@
+{
+  "stage": "COMPLETED",
+  "pid": 528729,
+  "timestamp": 1794998026.6843102,
+  "detector_training_started": false,
+  "training_approved": false,
+  "images": 12,
+  "manual_review": "pending"
+}

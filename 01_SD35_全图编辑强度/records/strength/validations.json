@@ -1,0 +1,29 @@
+[
+  {
+    "source_id": "scene0000",
+    "test": "same_seed_repeat",
+    "exact_equal": true,
+    "max_error": 0.0
+  },
+  {
+    "source_id": "scene0000",
+    "test": "strength1_existing_baseline",
+    "identical_jpeg": true,
+    "jpeg_pixel_mae": 0.0,
+    "jpeg_pixel_max_error": 0
+  },
+  {
+    "source_id": "scene0004",
+    "test": "strength1_existing_baseline",
+    "identical_jpeg": true,
+    "jpeg_pixel_mae": 0.0,
+    "jpeg_pixel_max_error": 0
+  },
+  {
+    "source_id": "scene0007",
+    "test": "strength1_existing_baseline",
+    "identical_jpeg": true,
+    "jpeg_pixel_mae": 0.0,
+    "jpeg_pixel_max_error": 0
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "stage": "COMPLETED",
+  "pid": 59066,
+  "epoch_time": 1796712668.4146712,
+  "new_rgb": 10,
+  "training_approved": false,
+  "review_status": "needs_visual_review"
+}

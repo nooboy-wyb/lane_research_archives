@@ -1,0 +1,72 @@
+[
+  {
+    "id": "hg1685",
+    "arm": "unprotected",
+    "band_rgb_mae": 0.05306034907698631,
+    "outside_rgb_mae": 0.03267429769039154,
+    "interpretation": "Appearance retention diagnostic only; not geometry error, GT validity or weather score."
+  },
+  {
+    "id": "hg1685",
+    "arm": "soft_mask",
+    "band_rgb_mae": 0.03642292320728302,
+    "outside_rgb_mae": 0.03234333544969559,
+    "interpretation": "Appearance retention diagnostic only; not geometry error, GT validity or weather score."
+  },
+  {
+    "id": "hg1716",
+    "arm": "unprotected",
+    "band_rgb_mae": 0.0412215031683445,
+    "outside_rgb_mae": 0.0302231777459383,
+    "interpretation": "Appearance retention diagnostic only; not geometry error, GT validity or weather score."
+  },
+  {
+    "id": "hg1716",
+    "arm": "soft_mask",
+    "band_rgb_mae": 0.028890181332826614,
+    "outside_rgb_mae": 0.029959673061966896,
+    "interpretation": "Appearance retention diagnostic only; not geometry error, GT validity or weather score."
+  },
+  {
+    "id": "hg1571",
+    "arm": "unprotected",
+    "band_rgb_mae": 0.0406339168548584,
+    "outside_rgb_mae": 0.04560438171029091,
+    "interpretation": "Appearance retention diagnostic only; not geometry error, GT validity or weather score."
+  },
+  {
+    "id": "hg1571",
+    "arm": "soft_mask",
+    "band_rgb_mae": 0.02898651733994484,
+    "outside_rgb_mae": 0.04530450701713562,
+    "interpretation": "Appearance retention diagnostic only; not geometry error, GT validity or weather score."
+  },
+  {
+    "id": "hg1452",
+    "arm": "unprotected",
+    "band_rgb_mae": 0.04010241851210594,
+    "outside_rgb_mae": 0.05364776402711868,
+    "interpretation": "Appearance retention diagnostic only; not geometry error, GT validity or weather score."
+  },
+  {
+    "id": "hg1452",
+    "arm": "soft_mask",
+    "band_rgb_mae": 0.020640922710299492,
+    "outside_rgb_mae": 0.05331148952245712,
+    "interpretation": "Appearance retention diagnostic only; not geometry error, GT validity or weather score."
+  },
+  {
+    "id": "hg1258",
+    "arm": "unprotected",
+    "band_rgb_mae": 0.043753255158662796,
+    "outside_rgb_mae": 0.03770427405834198,
+    "interpretation": "Appearance retention diagnostic only; not geometry error, GT validity or weather score."
+  },
+  {
+    "id": "hg1258",
+    "arm": "soft_mask",
+    "band_rgb_mae": 0.031273044645786285,
+    "outside_rgb_mae": 0.03750711679458618,
+    "interpretation": "Appearance retention diagnostic only; not geometry error, GT validity or weather score."
+  }
+]

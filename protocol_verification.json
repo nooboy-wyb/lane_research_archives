@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "code_checks": [
+    {
+      "experiment": "SD35_strength",
+      "file": "forward_renderer_strength.py",
+      "sha256": "2001ad431c75bf98712bec03126d6f8f7cba1ed68ffc473c1e9ed1c4d9272f62",
+      "passed": true
+    },
+    {
+      "experiment": "SD35_strength",
+      "file": "strength_support.py",
+      "sha256": "099a28460208c074fa990a4e315b675d65adfcfae5736bf874c948f802218f76",
+      "passed": true
+    },
+    {
+      "experiment": "SD35_strength",
+      "file": "rain_strength_pilot.py",
+      "sha256": "5b4625ae35a0e96b587c3629604efc903b8bc4ce8334f6203d43168d04729aba",
+      "passed": true
+    },
+    {
+      "experiment": "SD15_GT_region",
+      "file": "lane_mask_pilot.py",
+      "sha256": "0327a649020bd61c629b92ec2e0cdad626339657b9646299802126a9d4c3122b",
+      "passed": true
+    },
+    {
+      "experiment": "SD15_GT_region",
+      "file": "five_lane_structure_queue.py",
+      "sha256": "b6e973cb830d6a1008be33cdef43ff2d41c0da93eab3134b22fefec4cbcebbdf",
+      "passed": true
+    }
+  ],
+  "mask_completion_matches_protocol": true,
+  "new_generation_started": false,
+  "new_training_started": false
+}

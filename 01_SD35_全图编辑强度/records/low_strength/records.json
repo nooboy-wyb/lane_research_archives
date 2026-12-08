@@ -1,0 +1,287 @@
+[
+  {
+    "source_id": "scene0000",
+    "variant": "vae_roundtrip",
+    "strength": null,
+    "source": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06031840_0916.MP4/03960.jpg",
+    "roundtrip": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/images/scene0000/roundtrip.jpg",
+    "label": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06031840_0916.MP4/03960.lines.txt",
+    "image": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/rain_strength_low_v1_20261118/images/scene0000/vae_roundtrip/rain.jpg",
+    "image_sha256": "d0cdffe2c513e7e189d70982878741d51a80f5176155dd2e6d4e88e9823f8f24",
+    "seconds": 0.9106149673461914,
+    "trace": [],
+    "strength_trace": {
+      "initialization": "vae_only_no_diffusion",
+      "effective_steps": 0
+    },
+    "supervision_status": "unverified"
+  },
+  {
+    "source_id": "scene0000",
+    "variant": "strength_0p1",
+    "strength": 0.1,
+    "source": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06031840_0916.MP4/03960.jpg",
+    "roundtrip": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/images/scene0000/roundtrip.jpg",
+    "label": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06031840_0916.MP4/03960.lines.txt",
+    "image": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/rain_strength_low_v1_20261118/images/scene0000/strength_0p1/rain.jpg",
+    "image_sha256": "d67db43550872d13074477adf4387e38aa8bbe7d6a25549b2330e875df6eedd8",
+    "seconds": 20.554295539855957,
+    "trace": [
+      {
+        "step": 0,
+        "timestep": 149.7872314453125
+      },
+      {
+        "step": 1,
+        "timestep": 8.928571701049805
+      }
+    ],
+    "strength_trace": {
+      "strength": 0.1,
+      "effective_steps": 2,
+      "start_index": 18,
+      "start_timestep": 149.7872314453125,
+      "start_sigma": 0.14978723227977753,
+      "initialization": "source_rgb_flow_noise",
+      "source_latent_std": 1.0835610628128052,
+      "noise_std": 0.9952513575553894,
+      "initial_std": 0.9326521754264832,
+      "flow_formula_max_error": 0.0,
+      "latent_convention": "vae.mode * scaling_factor; no shift, matching author decoder"
+    },
+    "supervision_status": "unverified"
+  },
+  {
+    "source_id": "scene0000",
+    "variant": "strength_0p2",
+    "strength": 0.2,
+    "source": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06031840_0916.MP4/03960.jpg",
+    "roundtrip": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/images/scene0000/roundtrip.jpg",
+    "label": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06031840_0916.MP4/03960.lines.txt",
+    "image": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/rain_strength_low_v1_20261118/images/scene0000/strength_0p2/rain.jpg",
+    "image_sha256": "2ebdf08ebbcc086586768a67f7cd821a9ef86ea017d191b25dd0770a94f83e83",
+    "seconds": 18.37780475616455,
+    "trace": [
+      {
+        "step": 0,
+        "timestep": 364.3522033691406
+      },
+      {
+        "step": 1,
+        "timestep": 266.3297119140625
+      },
+      {
+        "step": 2,
+        "timestep": 149.7872314453125
+      },
+      {
+        "step": 3,
+        "timestep": 8.928571701049805
+      }
+    ],
+    "strength_trace": {
+      "strength": 0.2,
+      "effective_steps": 4,
+      "start_index": 16,
+      "start_timestep": 364.3522033691406,
+      "start_sigma": 0.36435219645500183,
+      "initialization": "source_rgb_flow_noise",
+      "source_latent_std": 1.0835610628128052,
+      "noise_std": 0.9952513575553894,
+      "initial_std": 0.7774145603179932,
+      "flow_formula_max_error": 0.0,
+      "latent_convention": "vae.mode * scaling_factor; no shift, matching author decoder"
+    },
+    "supervision_status": "unverified"
+  },
+  {
+    "source_id": "scene0004",
+    "variant": "vae_roundtrip",
+    "strength": null,
+    "source": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06040232_1050.MP4/01980.jpg",
+    "roundtrip": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/images/scene0004/roundtrip.jpg",
+    "label": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06040232_1050.MP4/01980.lines.txt",
+    "image": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/rain_strength_low_v1_20261118/images/scene0004/vae_roundtrip/rain.jpg",
+    "image_sha256": "d0872d2911cabeaa28fea3179ee6aa95df6e6c8c6006a95b6aff06defe4a3f56",
+    "seconds": 0.45353221893310547,
+    "trace": [],
+    "strength_trace": {
+      "initialization": "vae_only_no_diffusion",
+      "effective_steps": 0
+    },
+    "supervision_status": "unverified"
+  },
+  {
+    "source_id": "scene0004",
+    "variant": "strength_0p1",
+    "strength": 0.1,
+    "source": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06040232_1050.MP4/01980.jpg",
+    "roundtrip": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/images/scene0004/roundtrip.jpg",
+    "label": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06040232_1050.MP4/01980.lines.txt",
+    "image": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/rain_strength_low_v1_20261118/images/scene0004/strength_0p1/rain.jpg",
+    "image_sha256": "ef9717dfa45abbd8b0aeb02f215e6a15b74df84070febf987c3ad8a68ea67ef1",
+    "seconds": 18.421708822250366,
+    "trace": [
+      {
+        "step": 0,
+        "timestep": 149.7872314453125
+      },
+      {
+        "step": 1,
+        "timestep": 8.928571701049805
+      }
+    ],
+    "strength_trace": {
+      "strength": 0.1,
+      "effective_steps": 2,
+      "start_index": 18,
+      "start_timestep": 149.7872314453125,
+      "start_sigma": 0.14978723227977753,
+      "initialization": "source_rgb_flow_noise",
+      "source_latent_std": 1.11008882522583,
+      "noise_std": 0.9952513575553894,
+      "initial_std": 0.9554385542869568,
+      "flow_formula_max_error": 0.0,
+      "latent_convention": "vae.mode * scaling_factor; no shift, matching author decoder"
+    },
+    "supervision_status": "unverified"
+  },
+  {
+    "source_id": "scene0004",
+    "variant": "strength_0p2",
+    "strength": 0.2,
+    "source": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06040232_1050.MP4/01980.jpg",
+    "roundtrip": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/images/scene0004/roundtrip.jpg",
+    "label": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06040232_1050.MP4/01980.lines.txt",
+    "image": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/rain_strength_low_v1_20261118/images/scene0004/strength_0p2/rain.jpg",
+    "image_sha256": "3189f3025a6e3912b3a4b80c54e608ef8491a110508fddee752dc324ca40efba",
+    "seconds": 14.314171314239502,
+    "trace": [
+      {
+        "step": 0,
+        "timestep": 364.3522033691406
+      },
+      {
+        "step": 1,
+        "timestep": 266.3297119140625
+      },
+      {
+        "step": 2,
+        "timestep": 149.7872314453125
+      },
+      {
+        "step": 3,
+        "timestep": 8.928571701049805
+      }
+    ],
+    "strength_trace": {
+      "strength": 0.2,
+      "effective_steps": 4,
+      "start_index": 16,
+      "start_timestep": 364.3522033691406,
+      "start_sigma": 0.36435219645500183,
+      "initialization": "source_rgb_flow_noise",
+      "source_latent_std": 1.11008882522583,
+      "noise_std": 0.9952513575553894,
+      "initial_std": 0.7935317158699036,
+      "flow_formula_max_error": 0.0,
+      "latent_convention": "vae.mode * scaling_factor; no shift, matching author decoder"
+    },
+    "supervision_status": "unverified"
+  },
+  {
+    "source_id": "scene0007",
+    "variant": "vae_roundtrip",
+    "strength": null,
+    "source": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06030904_0770.MP4/04860.jpg",
+    "roundtrip": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/images/scene0007/roundtrip.jpg",
+    "label": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06030904_0770.MP4/04860.lines.txt",
+    "image": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/rain_strength_low_v1_20261118/images/scene0007/vae_roundtrip/rain.jpg",
+    "image_sha256": "c1d8eed221356a7b973deb3d3e6b0a21b529d3e607927628933b2ccea6d1af3e",
+    "seconds": 0.2634139060974121,
+    "trace": [],
+    "strength_trace": {
+      "initialization": "vae_only_no_diffusion",
+      "effective_steps": 0
+    },
+    "supervision_status": "unverified"
+  },
+  {
+    "source_id": "scene0007",
+    "variant": "strength_0p1",
+    "strength": 0.1,
+    "source": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06030904_0770.MP4/04860.jpg",
+    "roundtrip": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/images/scene0007/roundtrip.jpg",
+    "label": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06030904_0770.MP4/04860.lines.txt",
+    "image": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/rain_strength_low_v1_20261118/images/scene0007/strength_0p1/rain.jpg",
+    "image_sha256": "13b86ffa77351e24e6008ba104a05db54a7d07e84394142e90ebaae5c2a61a28",
+    "seconds": 13.927372694015503,
+    "trace": [
+      {
+        "step": 0,
+        "timestep": 149.7872314453125
+      },
+      {
+        "step": 1,
+        "timestep": 8.928571701049805
+      }
+    ],
+    "strength_trace": {
+      "strength": 0.1,
+      "effective_steps": 2,
+      "start_index": 18,
+      "start_timestep": 149.7872314453125,
+      "start_sigma": 0.14978723227977753,
+      "initialization": "source_rgb_flow_noise",
+      "source_latent_std": 1.0587096214294434,
+      "noise_std": 0.9952513575553894,
+      "initial_std": 0.9118660092353821,
+      "flow_formula_max_error": 0.0,
+      "latent_convention": "vae.mode * scaling_factor; no shift, matching author decoder"
+    },
+    "supervision_status": "unverified"
+  },
+  {
+    "source_id": "scene0007",
+    "variant": "strength_0p2",
+    "strength": 0.2,
+    "source": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06030904_0770.MP4/04860.jpg",
+    "roundtrip": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/images/scene0007/roundtrip.jpg",
+    "label": "/root/autodl-tmp/lane_detection/datasets/CULane/driver_161_90frame/06030904_0770.MP4/04860.lines.txt",
+    "image": "/root/autodl-tmp/IntrinsicWeather_download_20261116/autopilot_20261117/rain_strength_low_v1_20261118/images/scene0007/strength_0p2/rain.jpg",
+    "image_sha256": "344e26f8ab13b4a21da4f0a59b12d9bfcab291e71cdbced241d810ad7496a82b",
+    "seconds": 14.195687770843506,
+    "trace": [
+      {
+        "step": 0,
+        "timestep": 364.3522033691406
+      },
+      {
+        "step": 1,
+        "timestep": 266.3297119140625
+      },
+      {
+        "step": 2,
+        "timestep": 149.7872314453125
+      },
+      {
+        "step": 3,
+        "timestep": 8.928571701049805
+      }
+    ],
+    "strength_trace": {
+      "strength": 0.2,
+      "effective_steps": 4,
+      "start_index": 16,
+      "start_timestep": 364.3522033691406,
+      "start_sigma": 0.36435219645500183,
+      "initialization": "source_rgb_flow_noise",
+      "source_latent_std": 1.0587096214294434,
+      "noise_std": 0.9952513575553894,
+      "initial_std": 0.763658344745636,
+      "flow_formula_max_error": 0.0,
+      "latent_convention": "vae.mode * scaling_factor; no shift, matching author decoder"
+    },
+    "supervision_status": "unverified"
+  }
+]

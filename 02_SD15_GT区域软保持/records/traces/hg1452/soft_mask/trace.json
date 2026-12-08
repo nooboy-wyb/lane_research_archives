@@ -1,0 +1,148 @@
+{
+  "alpha": 0.5,
+  "steps": [
+    {
+      "index": 0,
+      "timestep": 272.563720703125,
+      "next_sigma": 0.6064453125,
+      "latent_before_sha256": "673c237e600147f02ad979bf301c8590a43b457437f071577c58f4c78cc55fcf",
+      "latent_after_sha256": "3fcd6caa0761271a0061b60898e769bee72ecf5b99e24049d48fd92be065bd14",
+      "band_correction_mean": 0.015571344643831253,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 1,
+      "timestep": 214.38182067871094,
+      "next_sigma": 0.48291015625,
+      "latent_before_sha256": "480c8bbab158bb1bc9aec77421274ca125dcb1b223df42dc84b43841def847d0",
+      "latent_after_sha256": "d56d7c5b9b6252fce05144e59e230b266ca9cbb5b2696a3b5860c806aa84bb80",
+      "band_correction_mean": 0.022571351379156113,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 2,
+      "timestep": 161.84963989257812,
+      "next_sigma": 0.3818359375,
+      "latent_before_sha256": "3df2b340b5000f0c67483d21f2267877ef244eff6bcf99f673e60ffbb174a3c4",
+      "latent_after_sha256": "df6c339d9b5ec6e31d43816946051bf1b57e6cbce3cb67bba748479a851565e1",
+      "band_correction_mean": 0.025364169850945473,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 3,
+      "timestep": 116.8443832397461,
+      "next_sigma": 0.29931640625,
+      "latent_before_sha256": "2e730de770fd1ead6bcd9101aeac3a0bae2ceced5a38606b0ff00b6545307019",
+      "latent_after_sha256": "40108e1ddc57e5c90290eb39d9cf82ac1eb6816bf13acfcbe43cd28577d94483",
+      "band_correction_mean": 0.02607029862701893,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 4,
+      "timestep": 80.44659423828125,
+      "next_sigma": 0.232666015625,
+      "latent_before_sha256": "513ccd83c4f38595de68fc01cfac78dd9a3b1b81fd5fafab51cea399b6827187",
+      "latent_after_sha256": "20cca668975ea034ad0f9ea1b9ddaaf3faa7c73a44288a39f31f383ad413742e",
+      "band_correction_mean": 0.02554846741259098,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 5,
+      "timestep": 52.75361251831055,
+      "next_sigma": 0.1790771484375,
+      "latent_before_sha256": "9023e782807af4a68e1c9684cb0959a4a2583ff4248d109edcc1854981071f07",
+      "latent_after_sha256": "0c5fcc336e9f85909e1cab0f6dbdd3a57d3eb6cb92822b25a77eb48da57dea59",
+      "band_correction_mean": 0.024334894493222237,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 6,
+      "timestep": 32.941444396972656,
+      "next_sigma": 0.136474609375,
+      "latent_before_sha256": "0c6cfdaad2897fc1cb5bb83b81390cfb3b3fccc527fd7716cb33d0d07776e370",
+      "latent_after_sha256": "3f77ea416d444166f121c0452dcd8bf69b0cfa487c945984d340738a79ad03b3",
+      "band_correction_mean": 0.022655820474028587,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 7,
+      "timestep": 19.57810401916504,
+      "next_sigma": 0.1029052734375,
+      "latent_before_sha256": "2f96368b729268adf1205293b3cd9010834558fd8bf77effd9ff559623dd127f",
+      "latent_after_sha256": "84ff22a1f4743d34f1339e1a0c8a61991757b53b5f712fcaa61118231bde2fff",
+      "band_correction_mean": 0.020637892186641693,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 8,
+      "timestep": 11.01384162902832,
+      "next_sigma": 0.07666015625,
+      "latent_before_sha256": "47fae8158dff76dfae6b3ab5d295e4e39f162483c6cbd917792df1277f0d2c8f",
+      "latent_after_sha256": "7321e16d2e0492d3dd2d3aad3794f0892efbe6436c8cc970755446eb01fe0af5",
+      "band_correction_mean": 0.018447456881403923,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 9,
+      "timestep": 5.790827751159668,
+      "next_sigma": 0.056365966796875,
+      "latent_before_sha256": "f6d50fd09ff37ad3a0a72a3b4ce1183092e4927d62502b6c72a6d00b06a6dbac",
+      "latent_after_sha256": "f365696fe24b24cd99707e0d27bcc854666621480838609e320984686807dd5e",
+      "band_correction_mean": 0.016184866428375244,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 10,
+      "timestep": 2.7297327518463135,
+      "next_sigma": 0.040863037109375,
+      "latent_before_sha256": "4626497a71a8130bdb52fa638ac0921197373f5b27bc145046f3db5d266a7df4",
+      "latent_after_sha256": "4604b160fa03cc8519668908aded11d6ba17abe46917c3bff6f811d24344e387",
+      "band_correction_mean": 0.013971361331641674,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 11,
+      "timestep": 0.96809983253479,
+      "next_sigma": 0.0291748046875,
+      "latent_before_sha256": "79bd7ab4609073023e3ecdfc21ce30858a0f6c57a630ff6341c70e85de7f4040",
+      "latent_after_sha256": "6e714ca9296da818ee5badb85522aaf9c8bbd87d020371dbe1cb345deee9e2d3",
+      "band_correction_mean": 0.011891359463334084,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 12,
+      "timestep": 0.0,
+      "next_sigma": 0.0,
+      "latent_before_sha256": "10411dee37654dfb29bf5f5950758acdbfa455bb577b36902a5ec713bb11a302",
+      "latent_after_sha256": "b9dbe8fbc3910e3c5063645322511bb83abed2394b88a0e14f70d04ca0bd8001",
+      "band_correction_mean": 0.01505279541015625,
+      "outside_correction_max": 0.0
+    }
+  ],
+  "control_calls": 13,
+  "mask_sha256": "000928e57a9db60850e7165bb291c461673e4ffe83e5ad7ee0681b965a571d68",
+  "mask_shape": [
+    1,
+    1,
+    72,
+    200
+  ],
+  "source_init_sha256": "4f3b5e2ee8b31f3cde49e81931ce122884d8e399cfcf3175ffadd2a6809cf72a",
+  "noise_sha256": "886834fd5fc32b21ae68edd25088061d660b1edd94684739836b38579de7c1ac",
+  "latent_sha256": "6de82a08edbee6aa1b0eced0d5824869f2013ebad3c60c757eb9c3eb8467648b",
+  "control_sha256": "40a620de564740e74b5453619ca2db4568d256f409e876020143a63413036c8d",
+  "files": [
+    {
+      "path": "images/hg1452/soft_mask/gt_overlay.png",
+      "sha256": "57a3d8f7edf70669431ddc2792a70b61c80d38124b85f310669e5d7799f2b536"
+    },
+    {
+      "path": "images/hg1452/soft_mask/rain.png",
+      "sha256": "4b05f7ae7937338103336a6637539f762560e5872197076827ac62795b5ddcc8"
+    },
+    {
+      "path": "images/hg1452/soft_mask/rain_native.png",
+      "sha256": "4706067497f3274ea0c0a06c3b6e6ef60c165aa029629a923425f140632e44ec"
+    }
+  ]
+}

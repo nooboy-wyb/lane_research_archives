@@ -1,0 +1,208 @@
+{
+  "stage": "CPU_MASK_REVIEW_ONLY",
+  "new_model_images": 0,
+  "gt_unchanged": true,
+  "meaning": "White mask means GT coordinate neighborhood to constrain; not visible paint segmentation.",
+  "resizing": "Whole 1640x590 image to1600x576 without crop; binary region mask uses nearest neighbor.",
+  "limitation": "16px is a candidate region width, not calibrated marking width; annotated occlusions remain inside mask.",
+  "generation_usage": "Existing completed run used Canny OR color candidates, not this full region as a protection mechanism.",
+  "implementation_pending": "A generator must consume this region through an explicit spatial editing or loss mechanism; feeding it as Canny is not pixel protection.",
+  "review": "Check GT alignment, band coverage and overreach; judge occlusions separately. Color overlay is only a heuristic.",
+  "cases": [
+    {
+      "id": "hg1685",
+      "source_size": [
+        1640,
+        590
+      ],
+      "model_size": [
+        1600,
+        576
+      ],
+      "source_band_width": 16,
+      "full_band_pixels": 47083,
+      "color_candidate_pixels": 2906,
+      "matches_existing_band": true,
+      "center_covered": true,
+      "label_sha256": "2f875e6e378455595ae33354bd876331bcfe4e30e3c7e2a3a12e0a2920c25826",
+      "files": [
+        {
+          "path": "review/gt_region_mask/hg1685/color_candidate_overlay.png",
+          "sha256": "97abcbf782c615c47d850caba7d24a87279e787d6341d461cd91fabb7869f039"
+        },
+        {
+          "path": "review/gt_region_mask/hg1685/region_mask.png",
+          "sha256": "9e5bc9574fc1467ac5ddc644087a958bc52bb32e002c8f2297a1d95e3e6cae7c"
+        },
+        {
+          "path": "review/gt_region_mask/hg1685/region_mask_model.png",
+          "sha256": "ad63b70b780fa906721ff0e42ba92bbde7cffb0c53d1f1ceea096e34c0b82133"
+        },
+        {
+          "path": "review/gt_region_mask/hg1685/region_overlay.png",
+          "sha256": "a4cef45a328a04363b8c17fde43e7ece17c67ed69525de78f20f495b857b3335"
+        },
+        {
+          "path": "review/gt_region_mask/hg1685/source_gt.png",
+          "sha256": "3519aae487c78d43a64a5908234e3c818028761a01fa63d3b75191c9d01b1a5c"
+        }
+      ]
+    },
+    {
+      "id": "hg1716",
+      "source_size": [
+        1640,
+        590
+      ],
+      "model_size": [
+        1600,
+        576
+      ],
+      "source_band_width": 16,
+      "full_band_pixels": 33498,
+      "color_candidate_pixels": 1028,
+      "matches_existing_band": true,
+      "center_covered": true,
+      "label_sha256": "d0b4b38331965a28c97125752f236c68b98662d1130e8d29d1f72e44a096a62f",
+      "files": [
+        {
+          "path": "review/gt_region_mask/hg1716/color_candidate_overlay.png",
+          "sha256": "7bd6c0cc3d314ba4228a7c6c6a531ef1ebc24e07d0f6e7b486c6069e753ca100"
+        },
+        {
+          "path": "review/gt_region_mask/hg1716/region_mask.png",
+          "sha256": "cc1c9ffccc9ee6d29f8fc8e1223be4f770eafdbdd7ef67b227784cfa2a6e3750"
+        },
+        {
+          "path": "review/gt_region_mask/hg1716/region_mask_model.png",
+          "sha256": "e51915bdb171e6552c57be1eff33ed4934dde94e184fef84b5f6b28c2330242a"
+        },
+        {
+          "path": "review/gt_region_mask/hg1716/region_overlay.png",
+          "sha256": "05e603ad61efa3ccd414dbdd9823e3f3765fe6e2141c8d8d769ea6ff4d3e2844"
+        },
+        {
+          "path": "review/gt_region_mask/hg1716/source_gt.png",
+          "sha256": "b52015bd0e901c405783bbf73533cfdb7bd2c9ef15e95d5aafec168369f0d351"
+        }
+      ]
+    },
+    {
+      "id": "hg1571",
+      "source_size": [
+        1640,
+        590
+      ],
+      "model_size": [
+        1600,
+        576
+      ],
+      "source_band_width": 16,
+      "full_band_pixels": 32361,
+      "color_candidate_pixels": 794,
+      "matches_existing_band": true,
+      "center_covered": true,
+      "label_sha256": "57fe1ba6708e6f3e4dee9fa0a410e2cb57091bd38a9cce6f6f2207f0f0909c5c",
+      "files": [
+        {
+          "path": "review/gt_region_mask/hg1571/color_candidate_overlay.png",
+          "sha256": "c27a9c62903225b014aef24e2d4ed16ea2faaf3e99f6637e0c1a76561a5b72ef"
+        },
+        {
+          "path": "review/gt_region_mask/hg1571/region_mask.png",
+          "sha256": "f390f62764e2d20283cee0f52f60b1264da174fe61ebdd918c103f82862dff01"
+        },
+        {
+          "path": "review/gt_region_mask/hg1571/region_mask_model.png",
+          "sha256": "27461e6cc60d3f5ed37f7d7d2a80df6fdb676c76b5512537e256a8dc2961a9dc"
+        },
+        {
+          "path": "review/gt_region_mask/hg1571/region_overlay.png",
+          "sha256": "0a6adcd3d858e0423e886d9d613ad797652dd098119f4c495a3f2c1e6bc16160"
+        },
+        {
+          "path": "review/gt_region_mask/hg1571/source_gt.png",
+          "sha256": "b3b01062adc1da5f1c86e5e09f48981efa774571758cffda600f0cebbff95d3f"
+        }
+      ]
+    },
+    {
+      "id": "hg1452",
+      "source_size": [
+        1640,
+        590
+      ],
+      "model_size": [
+        1600,
+        576
+      ],
+      "source_band_width": 16,
+      "full_band_pixels": 30306,
+      "color_candidate_pixels": 714,
+      "matches_existing_band": true,
+      "center_covered": true,
+      "label_sha256": "cec30643a8397ffc8fbbd6c2d5e45847799c9651937ecb875f8f750d17dccc2f",
+      "files": [
+        {
+          "path": "review/gt_region_mask/hg1452/color_candidate_overlay.png",
+          "sha256": "722673eb23e0707538e31993d4e80c717c5b8682d88e56b5e949e3c70ecb7f3b"
+        },
+        {
+          "path": "review/gt_region_mask/hg1452/region_mask.png",
+          "sha256": "9eb023af97d4e3ca7aee402dbb3e67306a022e50948d70a26fc49580af1fd528"
+        },
+        {
+          "path": "review/gt_region_mask/hg1452/region_mask_model.png",
+          "sha256": "279be9e5c91a70ad76e2b913c8f8d2d1c0c5af52af6702e2a837f7ed9ec21ea7"
+        },
+        {
+          "path": "review/gt_region_mask/hg1452/region_overlay.png",
+          "sha256": "23773d240282b12cb8958b6342f1b71132c395c9076e20b53370f838ae92b9a2"
+        },
+        {
+          "path": "review/gt_region_mask/hg1452/source_gt.png",
+          "sha256": "7d7c679d08cc42fd3671bef47f63a881aded806f5eb98523a57a14ad85cc6e7d"
+        }
+      ]
+    },
+    {
+      "id": "hg1258",
+      "source_size": [
+        1640,
+        590
+      ],
+      "model_size": [
+        1600,
+        576
+      ],
+      "source_band_width": 16,
+      "full_band_pixels": 29414,
+      "color_candidate_pixels": 40,
+      "matches_existing_band": true,
+      "center_covered": true,
+      "label_sha256": "e708388d06acf3d36ec992a28accc2afad4035857d731d39622ef47b26091a12",
+      "files": [
+        {
+          "path": "review/gt_region_mask/hg1258/color_candidate_overlay.png",
+          "sha256": "e8a475b007f69660daf8fcd5778fc883dacd764c6bf53ea5a2e785425349cf9a"
+        },
+        {
+          "path": "review/gt_region_mask/hg1258/region_mask.png",
+          "sha256": "2890a51161cd6a69b03cdd3ce4778a8b4057ea8c9a381578590a272092602854"
+        },
+        {
+          "path": "review/gt_region_mask/hg1258/region_mask_model.png",
+          "sha256": "0a481a651c0f97c8f2f178dda6d77183f953d4124dc053a3c100b95e40e652d7"
+        },
+        {
+          "path": "review/gt_region_mask/hg1258/region_overlay.png",
+          "sha256": "936d708da43377e9d466629608e9f57f73bccfd480c654755309544799bb8eca"
+        },
+        {
+          "path": "review/gt_region_mask/hg1258/source_gt.png",
+          "sha256": "368fa1b15cb206bc2314beb332291d8191a093ebdff346e84d401e2dbe824b39"
+        }
+      ]
+    }
+  ]
+}

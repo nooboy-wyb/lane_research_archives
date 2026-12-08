@@ -1,0 +1,26 @@
+{
+  "source_ids": [
+    "scene0000",
+    "scene0004",
+    "scene0007"
+  ],
+  "strengths": [
+    0,
+    0.35,
+    0.65,
+    1
+  ],
+  "num_inference_steps": 20,
+  "guidance_scale": 6.0,
+  "image_guidance_scale": 1.5,
+  "seed": 65029,
+  "prompt": "A rainy day.",
+  "source_latent": "VAE mode * scaling_factor; matches author decode without shift",
+  "author_weights_changed": false,
+  "scope": "rain_image_diagnostics_only",
+  "hashes": {
+    "forward_renderer_strength.py": "2001ad431c75bf98712bec03126d6f8f7cba1ed68ffc473c1e9ed1c4d9272f62",
+    "strength_support.py": "099a28460208c074fa990a4e315b675d65adfcfae5736bf874c948f802218f76",
+    "rain_strength_pilot.py": "5b4625ae35a0e96b587c3629604efc903b8bc4ce8334f6203d43168d04729aba"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "pairs": 5,
+  "new_rgb": 10,
+  "mask_effect_verified": true,
+  "baseline_exact_matches": 5,
+  "original_gt_unchanged": true,
+  "training_approved": false,
+  "review_status": "needs_visual_review",
+  "protocol_sha256": "68ee9c8114a73fe2983e8199201bc3b221b50c971a4d2d7dd94ff42e342fc389",
+  "finished": 1796712668.414406
+}

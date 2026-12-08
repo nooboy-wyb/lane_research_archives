@@ -1,0 +1,148 @@
+{
+  "alpha": 0.5,
+  "steps": [
+    {
+      "index": 0,
+      "timestep": 272.563720703125,
+      "next_sigma": 0.6064453125,
+      "latent_before_sha256": "70de62ba41574ff7f2917e6bf764fe8edcd5b209c14f860085e199248faa9d37",
+      "latent_after_sha256": "157815e0b9da29c9b4c9ef1e69e391845b09c7de60b26172f2e71022ed101517",
+      "band_correction_mean": 0.016424594447016716,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 1,
+      "timestep": 214.38182067871094,
+      "next_sigma": 0.48291015625,
+      "latent_before_sha256": "4e5df23476b7db809fc2c7309143d933447b30035e11d8aef0f28bace8899107",
+      "latent_after_sha256": "3f593d4098e8784d4c3bc3e0843454dfeea125a8cf87f387f13dfc6a51cb9ae4",
+      "band_correction_mean": 0.02370905876159668,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 2,
+      "timestep": 161.84963989257812,
+      "next_sigma": 0.3818359375,
+      "latent_before_sha256": "e0b888c598506a859c88eb8edbf8480f89a4fe207861a4b5503187585dfde610",
+      "latent_after_sha256": "862a7bcef6ab1a358cddd8076a28d84ac46c7143a42f707694972b66ccfd04a3",
+      "band_correction_mean": 0.026440368965268135,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 3,
+      "timestep": 116.8443832397461,
+      "next_sigma": 0.29931640625,
+      "latent_before_sha256": "c7e0030b4df8a38f26aade728432d1da98be2fe67c93ce353b4aee1823c6a269",
+      "latent_after_sha256": "468db8447cefb3c6c38151dc8f0ade954bf790468dbea5d697a2fe6117a2bc94",
+      "band_correction_mean": 0.026881016790866852,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 4,
+      "timestep": 80.44659423828125,
+      "next_sigma": 0.232666015625,
+      "latent_before_sha256": "e6bbb9db0f5538345cc771b83d26f21449778b549e70f6840c054d0a84e25f44",
+      "latent_after_sha256": "c731ab7e721e33231b4207da7b7521ba0c58464bf9afcdcd07e0e447a0c8e111",
+      "band_correction_mean": 0.02601689286530018,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 5,
+      "timestep": 52.75361251831055,
+      "next_sigma": 0.1790771484375,
+      "latent_before_sha256": "8a8911be01df92555413915234a340cf42ffd2d7cc542b3edb9edfae36d197e8",
+      "latent_after_sha256": "529be70384836393419362654c63990004d862a8da27c66d4f40f484bfd9af42",
+      "band_correction_mean": 0.0244875680655241,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 6,
+      "timestep": 32.941444396972656,
+      "next_sigma": 0.136474609375,
+      "latent_before_sha256": "738878d265186eb00dadc05a287874f7d59cdbb18453d67f18b75ca380e0f645",
+      "latent_after_sha256": "5e110d77a34ea3eea4d313352a36bff3eb8fb36730a7c72e88f7c7cd48e348a5",
+      "band_correction_mean": 0.022576430812478065,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 7,
+      "timestep": 19.57810401916504,
+      "next_sigma": 0.1029052734375,
+      "latent_before_sha256": "ecad1dd511d735d82fde2cc7e2a70766bac04187e76f7103529c7b45ccad6c33",
+      "latent_after_sha256": "39659bd24b8c3c155948bf65ae71ed2335cc72ae1322efff4550516b677b35dc",
+      "band_correction_mean": 0.020398318767547607,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 8,
+      "timestep": 11.01384162902832,
+      "next_sigma": 0.07666015625,
+      "latent_before_sha256": "b44d2de5cf7209ca23131a883a6adc844549c0428c79336f383481696888944e",
+      "latent_after_sha256": "6a1f204ec6d9252a25a8a7957060ee584cbf0b078e8dd5aac78835763074212c",
+      "band_correction_mean": 0.018139803782105446,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 9,
+      "timestep": 5.790827751159668,
+      "next_sigma": 0.056365966796875,
+      "latent_before_sha256": "c44fdb71648ab076d203003d0644dec9150c9e26a3f5c3d2c69d22a5bc02b09a",
+      "latent_after_sha256": "f8746cd0f842995dea8a023c7ffef7d7f61f3ec2f15fc40851d89198c3789c7a",
+      "band_correction_mean": 0.015872400254011154,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 10,
+      "timestep": 2.7297327518463135,
+      "next_sigma": 0.040863037109375,
+      "latent_before_sha256": "2a114ce4640ff36df111c12bd7cae8105ae31bf331bd90a6c6d424d7528d9834",
+      "latent_after_sha256": "c06cbbbee9adc6b673cba281720b611da90e64ad2618e0ead7358aabcd4b622f",
+      "band_correction_mean": 0.013681529089808464,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 11,
+      "timestep": 0.96809983253479,
+      "next_sigma": 0.0291748046875,
+      "latent_before_sha256": "ba509e1b262bc95de10ff50c410c4a9a4a412ccc0895b1a7383a5507aca568e7",
+      "latent_after_sha256": "461b032700fc6f665cf4f16eac3ca4606c27745e91d55c3506f15a2bae5abbe1",
+      "band_correction_mean": 0.01163464691489935,
+      "outside_correction_max": 0.0
+    },
+    {
+      "index": 12,
+      "timestep": 0.0,
+      "next_sigma": 0.0,
+      "latent_before_sha256": "b8431c1394da786a840e5b47f6dcd87c27fbcc28d2ab18f3574dbbd6caa5994b",
+      "latent_after_sha256": "c7688f9cfc7826999ffa091d02c857d1cf257f81711c9f984c87e8eb918a9be0",
+      "band_correction_mean": 0.01484901737421751,
+      "outside_correction_max": 0.0
+    }
+  ],
+  "control_calls": 13,
+  "mask_sha256": "51d0456d90341f2c0a9b2fb2ea646058d5cd60e463d0845e022729de82c20afa",
+  "mask_shape": [
+    1,
+    1,
+    72,
+    200
+  ],
+  "source_init_sha256": "c50601ee29eccc2b1b914decea00659c3538ebdfc52a54b3accf6749fc8f2640",
+  "noise_sha256": "886834fd5fc32b21ae68edd25088061d660b1edd94684739836b38579de7c1ac",
+  "latent_sha256": "65161c8a43bc269c9f0bc095066c25ad74f3d0a76c3a0e64f673e31c979651de",
+  "control_sha256": "7524a6a8223474ae2367cdc73936ebc971aa7e1eb5f718172c319c86385b0fe2",
+  "files": [
+    {
+      "path": "images/hg1685/soft_mask/gt_overlay.png",
+      "sha256": "16ca751af708dc3c3d5332e82d6dca8ceaa311ba9bd415fac5ed2486040a9ef9"
+    },
+    {
+      "path": "images/hg1685/soft_mask/rain.png",
+      "sha256": "e37fa3273349187224df40c44bf358af0b20162df226945877ac2c82b41e6c2c"
+    },
+    {
+      "path": "images/hg1685/soft_mask/rain_native.png",
+      "sha256": "09c22b7804bc2e78bbd02ff6eee727e930402deecaea1e906ec99b691a44eb55"
+    }
+  ]
+}

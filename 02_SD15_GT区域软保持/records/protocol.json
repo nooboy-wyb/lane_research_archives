@@ -1,0 +1,337 @@
+{
+  "reference": "/root/autodl-tmp/lane_generation_runs/20261203_01_lane_structure_five_r01",
+  "reference_protocol_sha256": "3bb7a4cdb943d6e31c91e1a988962ee5e6f046b00cd6a7ae227f7f53e2a5f73b",
+  "code_sha256": "0327a649020bd61c629b92ec2e0cdad626339657b9646299802126a9d4c3122b",
+  "helper_sha256": "b6e973cb830d6a1008be33cdef43ff2d41c0da93eab3134b22fefec4cbcebbdf",
+  "inputs": [
+    {
+      "id": "hg1685",
+      "source": "/root/autodl-tmp/lane_detection/datasets/HGLane/CULane_6x5k/normal/normal_1685.jpg",
+      "label": "/root/autodl-tmp/lane_detection/datasets/HGLane/CULane_6x5k/normal/normal_1685.lines.txt",
+      "source_sha256": "3f3d19706a7e176a5a1f0cb2d62982d15ef63e4f26289a4f442040d670b63c5e",
+      "label_sha256": "2f875e6e378455595ae33354bd876331bcfe4e30e3c7e2a3a12e0a2920c25826",
+      "source_band_pixels": 47083,
+      "latent_region_shape": [
+        1,
+        1,
+        72,
+        200
+      ],
+      "latent_region_sha256": "2176d128c999d745e20afafeef2962d9b15e1f2a3ebe3addd824e11847823f2a",
+      "latent_nonzero": 1062,
+      "files": [
+        {
+          "path": "images/hg1685/gt_band_control.png",
+          "sha256": "a6a3465f5f81a5756f887cd5273f730e65c381447b349b43a94d6c133e9f7d0c"
+        },
+        {
+          "path": "images/hg1685/lane_band.png",
+          "sha256": "9e5bc9574fc1467ac5ddc644087a958bc52bb32e002c8f2297a1d95e3e6cae7c"
+        },
+        {
+          "path": "images/hg1685/region_mask_model.png",
+          "sha256": "0767c59e82db831bde7f1d45fe62ce4d2bbe1afa31346b6f26e5148befd143bd"
+        },
+        {
+          "path": "images/hg1685/source.png",
+          "sha256": "430ff6e24a579d6bf07a645148d0263744d4beb14393aec97aa184411692561f"
+        }
+      ]
+    },
+    {
+      "id": "hg1716",
+      "source": "/root/autodl-tmp/lane_detection/datasets/HGLane/CULane_6x5k/normal/normal_1716.jpg",
+      "label": "/root/autodl-tmp/lane_detection/datasets/HGLane/CULane_6x5k/normal/normal_1716.lines.txt",
+      "source_sha256": "9088a2693e08cb92b1bd3779153a79307a278c1206780c4c11c5a1530f798a10",
+      "label_sha256": "d0b4b38331965a28c97125752f236c68b98662d1130e8d29d1f72e44a096a62f",
+      "source_band_pixels": 33498,
+      "latent_region_shape": [
+        1,
+        1,
+        72,
+        200
+      ],
+      "latent_region_sha256": "62aded6ff4b3dc0ba4624b4a75a9fdcd8ab590391bb71588270f4ad60145d64f",
+      "latent_nonzero": 773,
+      "files": [
+        {
+          "path": "images/hg1716/gt_band_control.png",
+          "sha256": "4f642b474b120afbbf7986793a58ea18e2211a10de4268029484f6d313f03381"
+        },
+        {
+          "path": "images/hg1716/lane_band.png",
+          "sha256": "cc1c9ffccc9ee6d29f8fc8e1223be4f770eafdbdd7ef67b227784cfa2a6e3750"
+        },
+        {
+          "path": "images/hg1716/region_mask_model.png",
+          "sha256": "b18fd2e67efa541d0d1023e7e91d3c22b4bb359c09d7425d222c467a1b81cb79"
+        },
+        {
+          "path": "images/hg1716/source.png",
+          "sha256": "d332a35cd463c77e0bb0912c2f92e6c38ff5fe2674be5232e21761f4d111209d"
+        }
+      ]
+    },
+    {
+      "id": "hg1571",
+      "source": "/root/autodl-tmp/lane_detection/datasets/HGLane/CULane_6x5k/normal/normal_1571.jpg",
+      "label": "/root/autodl-tmp/lane_detection/datasets/HGLane/CULane_6x5k/normal/normal_1571.lines.txt",
+      "source_sha256": "d4c2091b95d72a2d5bfe8bcc0841e35b6d1cc060713942fb85431251d6b4a893",
+      "label_sha256": "57fe1ba6708e6f3e4dee9fa0a410e2cb57091bd38a9cce6f6f2207f0f0909c5c",
+      "source_band_pixels": 32361,
+      "latent_region_shape": [
+        1,
+        1,
+        72,
+        200
+      ],
+      "latent_region_sha256": "6d376839f6ec43343063cc741d95405ca7776977f6c35ad69a85da3df9952e58",
+      "latent_nonzero": 751,
+      "files": [
+        {
+          "path": "images/hg1571/gt_band_control.png",
+          "sha256": "4c51ddbd715c0624e69e4c3d33317728f2523e217115a6cc70410a8cfe5c02c5"
+        },
+        {
+          "path": "images/hg1571/lane_band.png",
+          "sha256": "f390f62764e2d20283cee0f52f60b1264da174fe61ebdd918c103f82862dff01"
+        },
+        {
+          "path": "images/hg1571/region_mask_model.png",
+          "sha256": "5bb7ac80e3b27eed249d6b0fba6b4413abc1be472856c667b8f593da2ecf4332"
+        },
+        {
+          "path": "images/hg1571/source.png",
+          "sha256": "5427e4c1b66a180359f2416b257bc4f65450f9b4e7e660e997d56bc25af116e8"
+        }
+      ]
+    },
+    {
+      "id": "hg1452",
+      "source": "/root/autodl-tmp/lane_detection/datasets/HGLane/CULane_6x5k/normal/normal_1452.jpg",
+      "label": "/root/autodl-tmp/lane_detection/datasets/HGLane/CULane_6x5k/normal/normal_1452.lines.txt",
+      "source_sha256": "323ae84058d27ae8fdb90f06bbd3339e240fbc3e58e73855f8fb26dc769a9dc7",
+      "label_sha256": "cec30643a8397ffc8fbbd6c2d5e45847799c9651937ecb875f8f750d17dccc2f",
+      "source_band_pixels": 30306,
+      "latent_region_shape": [
+        1,
+        1,
+        72,
+        200
+      ],
+      "latent_region_sha256": "049ba7c7900a1d078bfaa289fff5c83efb3b570b3a3e46d63233b8adc28d3109",
+      "latent_nonzero": 702,
+      "files": [
+        {
+          "path": "images/hg1452/gt_band_control.png",
+          "sha256": "b028817d2188ac79db4e7a6b8b7b731ee596f1650d9367ab5a0b88268a9528ba"
+        },
+        {
+          "path": "images/hg1452/lane_band.png",
+          "sha256": "9eb023af97d4e3ca7aee402dbb3e67306a022e50948d70a26fc49580af1fd528"
+        },
+        {
+          "path": "images/hg1452/region_mask_model.png",
+          "sha256": "bf8fe338eb1abd88ae89afe86c71305bd36c8675e88f826130ea4113fe2cf3e8"
+        },
+        {
+          "path": "images/hg1452/source.png",
+          "sha256": "8e44f1f38653367ac6b9d8e34d71dc0c85e3035e6fb60e99815e00726fe5e462"
+        }
+      ]
+    },
+    {
+      "id": "hg1258",
+      "source": "/root/autodl-tmp/lane_detection/datasets/HGLane/CULane_6x5k/normal/normal_1258.jpg",
+      "label": "/root/autodl-tmp/lane_detection/datasets/HGLane/CULane_6x5k/normal/normal_1258.lines.txt",
+      "source_sha256": "99dc8b484b263a38778647a45920e4a644caf2c1fa94990d56343949992ae988",
+      "label_sha256": "e708388d06acf3d36ec992a28accc2afad4035857d731d39622ef47b26091a12",
+      "source_band_pixels": 29414,
+      "latent_region_shape": [
+        1,
+        1,
+        72,
+        200
+      ],
+      "latent_region_sha256": "7bbc40926cd1d2faf47c1f3e5e64b283c6dc1d32acaa77a0658254f92d760859",
+      "latent_nonzero": 678,
+      "files": [
+        {
+          "path": "images/hg1258/gt_band_control.png",
+          "sha256": "fdb9d9aaaa8e4ef3b30dab80372df44ad06ba67056b264374bd94661f4305546"
+        },
+        {
+          "path": "images/hg1258/lane_band.png",
+          "sha256": "2890a51161cd6a69b03cdd3ce4778a8b4057ea8c9a381578590a272092602854"
+        },
+        {
+          "path": "images/hg1258/region_mask_model.png",
+          "sha256": "457932f9c4b03f9274896276bd6e78de860870383d605da260c7a6104f1d2816"
+        },
+        {
+          "path": "images/hg1258/source.png",
+          "sha256": "c14690d4175d654a087f09a5e1bacdd015681d4873ab1e067ed19342c63c46c4"
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "model_index.json",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/model_index.json",
+      "bytes": 541,
+      "sha256": "e2f6f22e274374010aec30c79eb2d6e53fff4a36ac0225523a92cb2d41a83347"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "scheduler/scheduler_config.json",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/scheduler/scheduler_config.json",
+      "bytes": 308,
+      "sha256": "699cce92eb7c122e2eb7dfdea78e6187fda76a5ed4a8e42319b85610e620e091"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "text_encoder/config.json",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/text_encoder/config.json",
+      "bytes": 617,
+      "sha256": "845df614cb9327ae7bbea027316246fae917827407da6df13572e41b5f93b4cc"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "text_encoder/model.fp16.safetensors",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/text_encoder/model.fp16.safetensors",
+      "bytes": 246144864,
+      "sha256": "77795e2023adcf39bc29a884661950380bd093cf0750a966d473d1718dc9ef4e"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "tokenizer/merges.txt",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/tokenizer/merges.txt",
+      "bytes": 524619,
+      "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "tokenizer/vocab.json",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/tokenizer/vocab.json",
+      "bytes": 1059962,
+      "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "tokenizer/special_tokens_map.json",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/tokenizer/special_tokens_map.json",
+      "bytes": 472,
+      "sha256": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "tokenizer/tokenizer_config.json",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/tokenizer/tokenizer_config.json",
+      "bytes": 806,
+      "sha256": "00439066fcba73de57644cf41e4e3b9f2dbb09d7f3fc2005898ba52399045882"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "unet/config.json",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/unet/config.json",
+      "bytes": 743,
+      "sha256": "78f474de6bab3d893868f37be97b636ae65c0df3073ed3256ca458ff599b5f96"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/unet/diffusion_pytorch_model.fp16.safetensors",
+      "bytes": 1719125304,
+      "sha256": "c83908253f9a64d08c25fc90874c9c8aef9a329ce1ca5fb909d73b0c83d1ea21"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "vae/config.json",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/vae/config.json",
+      "bytes": 547,
+      "sha256": "786a7d21647ddea6a04b9675c03d3cb45e90a2f3c6da5fbda2c54ade040036de"
+    },
+    {
+      "model": "sd15",
+      "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "file": "vae/diffusion_pytorch_model.fp16.safetensors",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/sd15/vae/diffusion_pytorch_model.fp16.safetensors",
+      "bytes": 167335342,
+      "sha256": "4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c"
+    },
+    {
+      "model": "canny",
+      "repository": "lllyasviel/control_v11p_sd15_canny",
+      "revision": "115a470d547982438f70198e353a921996e2e819",
+      "file": "config.json",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/canny/config.json",
+      "bytes": 996,
+      "sha256": "8f13c37bac4c495785d6b5edcd604c013776690794d2dddff7579bbc70960801"
+    },
+    {
+      "model": "canny",
+      "repository": "lllyasviel/control_v11p_sd15_canny",
+      "revision": "115a470d547982438f70198e353a921996e2e819",
+      "file": "diffusion_pytorch_model.fp16.safetensors",
+      "path": "/root/autodl-tmp/IntrinsicWeather_download_20261116/hybrid_control_models/canny/diffusion_pytorch_model.fp16.safetensors",
+      "bytes": 722598642,
+      "sha256": "9ed3a7f834aca0d2b26f9c7f186b3ee29465de1d13e152459e8c9cbb25a0c0bc"
+    }
+  ],
+  "versions": {
+    "torch": "2.1.2+cu121",
+    "diffusers": "0.32.2",
+    "transformers": "4.47.1",
+    "numpy": "1.26.4",
+    "Pillow": "10.2.0"
+  },
+  "size": [
+    1600,
+    576
+  ],
+  "seed": 42,
+  "steps": 30,
+  "cfg": 6.0,
+  "control_scale": 1.0,
+  "strength": 0.45,
+  "prompt": "falling rain, daytime",
+  "negative": "Low-quality, distorted, unrealistic proportions, dull colors, out of focus, messy background, duplicate characters, foggy.",
+  "arms": {
+    "unprotected": 0.0,
+    "soft_mask": 0.5
+  },
+  "control": "Same gt_band_control in both arms; full band is a separate callback input.",
+  "mechanism": "After each Euler step: z <- z + alpha*M*(z_source + sigma_next*epsilon - z).",
+  "mask": "16px original GT band; nearest resize to model size; area resize to latent grid.",
+  "scope": "Source-latent soft anchoring, not pure geometry protection, exact HG-Lane reproduction or IntrinsicWeather repair.",
+  "occlusions": "Preserve observed source evidence softly, including occluders; no white-line painting or visibility segmentation.",
+  "limitations": "Latent mask has 8px spatial resolution; decoder influence can cross its boundary. Band weather may be weakened.",
+  "budget": "5 fixed sources, one paired seed, two arms, 10 images; no training or parameter search.",
+  "maximum_new_rgb": 10,
+  "training_approved": false
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "zero_weight_identity": true,
+  "outside_region_unchanged": true,
+  "next_sigma_matches_scheduler": true,
+  "terminal_sigma_zero": true,
+  "cuda_initialized": false,
+  "protocol_sha256": "68ee9c8114a73fe2983e8199201bc3b221b50c971a4d2d7dd94ff42e342fc389",
+  "masks_verified": 5
+}

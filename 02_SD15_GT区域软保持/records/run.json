@@ -1,0 +1,8 @@
+{
+  "naming_protocol": "beijing_batch_folder_v1",
+  "run_id": "20261208_14_lane_mask_pilot_r01",
+  "task": "lane_mask_pilot",
+  "started_at": "2026-12-08T14:44:48.595580+08:00",
+  "timezone": "UTC+08:00",
+  "training_approved": false
+}
